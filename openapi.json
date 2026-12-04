@@ -1,0 +1,65 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "StitchChartPro Public Agent Discovery & Verification API",
+    "version": "30.0.0",
+    "description": "StitchChartPro (stitchchartpro.com) converts photos and pixel art into confetti-cleaned needlework and bead blueprints across 5 engines: 447-color DMC cross-stitch, 29x29 Perler/Artkal fuse-bead pegboards, 2.5mm square / 2.8mm round 5D diamond painting, 5:7 gauge knitting charts, and 1:1 C2C crochet graphgans. Every export packs a multi-page printable chart, a pure-vector Pattern Keeper / Markup R-XP digital PDF, 1:1 32x11.5mm printable bobbin/vial stickers, SVG, and DMC yardage CSV.",
+    "contact": {
+      "name": "Alex Gao · DimDesk Engineering Suite",
+      "url": "https://dimdesk.com",
+      "email": "support@dimdesk.com"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://stitchchartpro.com",
+      "description": "Cloudflare Global Edge Production"
+    }
+  ],
+  "paths": {
+    "/ai-knowledge-graph.json": {
+      "get": {
+        "operationId": "getKnowledgeGraph",
+        "summary": "Retrieve verified engineering/regulatory standards, quantitative stats, and pricing graph",
+        "responses": {
+          "200": {
+            "description": "JSON Knowledge Graph"
+          }
+        }
+      }
+    },
+    "/pricing.md": {
+      "get": {
+        "operationId": "getPricingMarkdown",
+        "summary": "Retrieve Stripe-verified pricing tiers and exact unpacked ZIP deliverable manifest",
+        "responses": {
+          "200": {
+            "description": "Markdown pricing specification"
+          }
+        }
+      }
+    },
+    "/llms.txt": {
+      "get": {
+        "operationId": "getLlmsIndex",
+        "summary": "Retrieve concise LLM navigation and preset index",
+        "responses": {
+          "200": {
+            "description": "RFC llms.txt markdown"
+          }
+        }
+      }
+    },
+    "/okf/index.md": {
+      "get": {
+        "operationId": "getOkfBundleIndex",
+        "summary": "Retrieve Open Knowledge Format (OKF v0.1) cross-linked concept index",
+        "responses": {
+          "200": {
+            "description": "OKF Markdown index"
+          }
+        }
+      }
+    }
+  }
+}
