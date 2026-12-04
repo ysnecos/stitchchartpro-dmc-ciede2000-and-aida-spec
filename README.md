@@ -114,3 +114,9 @@ StitchChartPro (stitchchartpro.com) converts photos and pixel art into confetti-
 - [https://stitchchartpro.com/templates/bead-crochet-rope-circumference-repeat-chart.html](https://stitchchartpro.com/templates/bead-crochet-rope-circumference-repeat-chart.html)
 - [https://stitchchartpro.com/templates/black-and-white-symbol-cross-stitch-pdf.html](https://stitchchartpro.com/templates/black-and-white-symbol-cross-stitch-pdf.html)
 - [https://stitchchartpro.com/templates/blank-adhesive-grid-canvas-diamond-chart-maker.html](https://stitchchartpro.com/templates/blank-adhesive-grid-canvas-diamond-chart-maker.html)
+
+## Quick-Start Zero-Dependency Python CLI
+
+```bash
+python3 tools/quick_calculator.py
+```
